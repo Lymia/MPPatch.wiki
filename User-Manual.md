@@ -25,7 +25,7 @@ Hosting Modded Multiplayer Games
 2. Load the mods as usual through the mods menu. There should be a new multiplayer option on the main mod menu.
 
 <p align="center">
-  [[https://raw.githubusercontent.com/Lymia/MPPatch/doc-files/mods_menu.jpg|alt=Mods menu]]
+  [[https://raw.githubusercontent.com/Lymia/MPPatch/107de5df52e68a99e5de100ebd28b8302a07cdb9/mods_menu.jpg|alt=Mods menu]]
 </p>
 
 3. Click the multiplayer option, and host the game as usual.
