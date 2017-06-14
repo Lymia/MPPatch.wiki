@@ -47,12 +47,11 @@ by Lua code. These functions are exported in the `patch.NetPatch` table, contain
    whatever the original function passes. Notably, this list starts empty, and will *not* include the original list.
  * `patch.NetPatch.overrideModList()` which must be called to actually replace the original mod list with the one built
    up using `pushMod`.
- * `patch.NetPatch.overrideReloadMods(int value)`, which overrides the flag passed to `SetActiveDLCAndMods` which
+ * `patch.NetPatch.overrideReloadMods(bool value)`, which overrides the flag passed to `SetActiveDLCAndMods` which
    controls if mods are reloaded. Although I'm not sure of this, this flag seems to force mods to be reloaded,
-   regardless of whether the mod list has changed at all. All non-zero values passed in are treated as `true`, and zero
-   is treated as `false`.
+   regardless of whether the mod list has changed at all.
  * `patch.NetPatch.pushDLC(int guid_1, int guid_2, int guid_3, int guid_4_high, int guid_4_low)`,
-   `patch.NetPatch.overrideDLCList()`, and `patch.NetPatch.overrideReloadDLC(int value)` function identically to the
+   `patch.NetPatch.overrideDLCList()`, and `patch.NetPatch.overrideReloadDLC(bool value)` function identically to the
    above functions, except they operate on the DLC list instead of the mod list. The parameters to `pushDLC` are the 4
    fields of the in-memory storage format Microsoft uses for GUIDs. The `Data4` field is split into two values,
    `guid_4_high`, containing the most significant 32 bits, and `guid_4_low`, containing the least significant 32 bits.
