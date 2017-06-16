@@ -37,6 +37,8 @@ Joining Modded Multiplayer Games
 
 1. Ensure you have MPPatch installed.
 
-2. Join the game as you would join a normal game. MPPatch will enable the same mods that the host has enabled automatically.
+2. Ensure you have subscribed to all mods the host is using and have downloaded them. To download the mods, go into the mod selector menu, and it will automatically download and update any mod you are subscribed to.
+
+3. Join the game as you would join a normal game. MPPatch will enable the same mods that the host has enabled automatically.
 
 Note that the new multiplayer menu in the mods menu does not allow you to join games. If you want to join a public game, join it through the multiplayer option in the main menu.
