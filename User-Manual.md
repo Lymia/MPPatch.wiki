@@ -1,7 +1,7 @@
 Installation
 ------------
 
-1. Ensure you have Java 8 or later installed on your computer. If you don't, you can [download it here](https://www.java.com/en/).
+1. Ensure you have Java 7 or later installed on your computer. If you don't, you can [download it here](https://www.java.com/en/). Java is only required for installation and not actually using MPPatch.
 
 2. Download the latest version of MPPatch from [here](https://github.com/Lymia/MPPatch/releases). You should download the .exe version on Windows, and the .jar version on Linux.
 
