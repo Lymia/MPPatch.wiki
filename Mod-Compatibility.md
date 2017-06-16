@@ -1,4 +1,4 @@
-MPPatch aims to be compatible with all mods. Any incompatible mods should be reported as a bug.
+MPPatch aims to be compatible with all mods that support multiplayer. Any incompatible mods should be reported as a bug.
 
 EUI should be fully compatible with MPPatch. Other fake DLC mods like it may not be compatible. Any DLC mod that significantly alters MPPatch's menu will likely not be compatible.
 
