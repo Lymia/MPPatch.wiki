@@ -1,19 +1,17 @@
 Installation
 ------------
 
-1. Ensure you have Java 7 or later installed on your computer. If you don't, you can [download it here](https://www.java.com/en/). Java is only required for installation and not actually using MPPatch.
+1. Download the latest version of MPPatch from [here](https://github.com/Lymia/MPPatch/releases/latest). You should download the .exe version on Windows, and the .AppImage version on Linux.
 
-2. Download the latest version of MPPatch from [here](https://github.com/Lymia/MPPatch/releases). You should download the .exe version on Windows, and the .jar version on Linux.
-
-3. Run the installer. It should bring up a window similar to the image below.
+2. Run the installer. It should bring up a window similar to the image below.
 
 <p align="center">
   [[https://raw.githubusercontent.com/Lymia/MPPatch/doc-files/installer-gui.png|alt=Installer GUI]]
 </p>
 
-4. Click "Install" or "Update" button.
+3. Click "Install" or "Update" button.
 
-5. If MPPatch installed successfully, it should show something similar to the image below in the bottom center of the main menu of Civilization V.
+4. If MPPatch installed successfully, it should show something similar to the image below in the bottom center of the main menu of Civilization V.
 
 <p align="center">
   [[https://raw.githubusercontent.com/Lymia/MPPatch/doc-files/version-string.jpg|alt=Main Menu version string]]
